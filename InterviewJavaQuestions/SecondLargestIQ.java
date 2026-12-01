@@ -1,7 +1,11 @@
 package InterviewJavaQuestions;
 
 public class SecondLargestIQ {
-    
+    public static void main(String[] args) {
+
+        int[] arrsl = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+        System.out.println(SecondLargest.findSecondLargest(arrsl));
+    }
 }
 
 class SecondLargest {
