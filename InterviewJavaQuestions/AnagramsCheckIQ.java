@@ -3,7 +3,9 @@ package InterviewJavaQuestions;
 import java.util.Arrays;
 
 public class AnagramsCheckIQ {
-    
+    public static void main(String[] args) {
+        
+    }
 }
 
 class AnagramCheck {
