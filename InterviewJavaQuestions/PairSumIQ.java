@@ -7,7 +7,7 @@ public class PairSumIQ {
     public static void main(String[] args) {
         int[] arrsum = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
 
-        PairSum.printPairs(arrsum, 10);
+        PairSum.printPairs(arrsum, 11);
     }
 }
 
@@ -21,5 +21,6 @@ class PairSum {
             }
             seen.add(num);
         }
+        
     }
 }
