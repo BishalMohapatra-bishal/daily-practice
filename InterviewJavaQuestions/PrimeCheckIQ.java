@@ -1,7 +1,9 @@
 package InterviewJavaQuestions;
 
 public class PrimeCheckIQ {
-    
+    public static void main(String[] args) {
+        
+    }
 }
 class PrimeCheck {
     public static boolean isPrime(int n) {
