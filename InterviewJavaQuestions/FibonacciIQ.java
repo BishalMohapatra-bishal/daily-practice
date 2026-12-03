@@ -1,7 +1,9 @@
 package InterviewJavaQuestions;
 
 public class FibonacciIQ {
-    
+    public static void main(String[] args) {
+        
+    }
 }
 
 class Fibonacci {
