@@ -2,7 +2,7 @@ package InterviewJavaQuestions;
 
 public class PrimeCheckIQ {
     public static void main(String[] args) {
-        
+        System.out.println(PrimeCheck.isPrime(23));
     }
 }
 class PrimeCheck {
