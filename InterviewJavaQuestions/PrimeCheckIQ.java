@@ -2,7 +2,11 @@ package InterviewJavaQuestions;
 
 public class PrimeCheckIQ {
     public static void main(String[] args) {
-        System.out.println(PrimeCheck.isPrime(23));
+        System.out.println();
+
+        if (PrimeCheck.isPrime(23)) {
+            System.out.println("is a prime number");
+        }
     }
 }
 class PrimeCheck {
