@@ -2,7 +2,7 @@ package InterviewJavaQuestions;
 
 public class FibonacciIQ {
     public static void main(String[] args) {
-        System.out.println(Fibonacci.printFibonacci(0););
+        Fibonacci.printFibonacci(1);
     }
 }
 
