@@ -8,7 +8,7 @@ public class IQ1 {
         //     System.out.println("JAVA");
         // }
 
-        int i = 0;
+        // int i = 0;
         // while (i  < 10) {
         //     System.out.println(i + "Hello");
         //     i++;
@@ -20,7 +20,7 @@ public class IQ1 {
         //     i++;
         
 
-        
+
 
     }
 }
