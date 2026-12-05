@@ -14,12 +14,13 @@ public class IQ1 {
         //     i++;
         // }
 
-        do {
-            System.out.println("Hello");
-        } while(i < 10); 
-            i++;
+        // do {
+        //     System.out.println("Hello");
+        // } while(i < 10); 
+        //     i++;
         
 
+        
 
     }
 }
