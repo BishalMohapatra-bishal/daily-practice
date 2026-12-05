@@ -9,10 +9,16 @@ public class IQ1 {
         // }
 
         int i = 0;
-        while (i  < 10) {
-            System.out.println(i + "Hello");
+        // while (i  < 10) {
+        //     System.out.println(i + "Hello");
+        //     i++;
+        // }
+
+        do {
+            System.out.println("Hello");
+        } while(i < 10); 
             i++;
-        }
+        
 
 
     }
