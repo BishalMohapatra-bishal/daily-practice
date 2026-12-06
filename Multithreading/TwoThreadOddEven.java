@@ -3,6 +3,12 @@ package Multithreading;
 public class TwoThreadOddEven {
     public static void main(String[] args) {
         
+        Thread oddThread = new Thread(printer::printOdd);
+        Thread evenThread = new Thread(printer::printEven);
+
+        oddThread.start();
+        evenThread.start();
+    }
     }
 }
 
