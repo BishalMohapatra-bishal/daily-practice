@@ -1,7 +1,9 @@
 package Multithreading;
 
 public class TwoThreadOddEven {
-    
+    public static void main(String[] args) {
+        
+    }
 }
 
 class OddEven {
