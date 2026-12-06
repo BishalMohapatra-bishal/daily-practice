@@ -10,7 +10,7 @@ class OddEven {
 
          private int number = 1;
          private final int max = 10;
-         
+
         while (number <= max) {
             if (number % 2 == 0) {
                 try {
@@ -22,6 +22,22 @@ class OddEven {
                 System.out.print(number + " ");
                 number++;
                 notify(); // Wake up the even thread
+            }
+        }
+    }
+
+     public synchronized void printEven() {
+        while (number <= max) {
+            if (number % 2 != 0) {
+                try {
+                    wait(); // Wait if it's an odd number's turn
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                }
+            } else {
+                System.out.print(number + " ");
+                number++;
+                notify(); // Wake up the odd thread
             }
         }
     }
