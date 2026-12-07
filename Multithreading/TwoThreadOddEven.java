@@ -3,24 +3,31 @@ package Multithreading;
 public class TwoThreadOddEven {
     public static void main(String[] args) {
         
-        OddEvenPrinter printer = new OddEvenPrinter();
+        OddEven printer = new OddEven();
 
         Thread oddThread = new Thread(printer::printOdd);
         Thread evenThread = new Thread(printer::printEven);
 
         oddThread.start();
         evenThread.start();
+
+        try {
+            oddThread.join();
+            evenThread.join();
+        } catch (InterruptedException e) {} 
+        
+        System.out.println("\n" + "Program ends here...");
+
+        }
     }
-    }
-}
+
 
 class OddEven {
 
+    private int number = 1;
+    private final int max = 10;
+
     public synchronized void printOdd() {
-
-         private int number = 1;
-         private final int max = 10;
-
         while (number <= max) {
             if (number % 2 == 0) {
                 try {
