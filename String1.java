@@ -8,5 +8,11 @@ public class String1 {
         String subStr = line.substring(last);
 
         System.out.println(subStr);
+
+        String fileName = "file.pdf";
+
+        int last2 = fileName.lastIndexOf(".");
+
+        System.out.println(last2);
     }
 }
