@@ -5,6 +5,8 @@ public class String1 {
         int last = line.lastIndexOf(".");
         System.out.println(last);
 
-        
+        String subStr = line.substring(last);
+
+        System.out.println(subStr);
     }
 }
