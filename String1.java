@@ -18,5 +18,7 @@ public class String1 {
         String sub2 = fileName.substring(last2);
 
         System.out.println(sub2);
+
+        
     }
 }
