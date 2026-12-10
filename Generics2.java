@@ -1,5 +1,8 @@
 public class Generics2 {
-    
+    public static void main(String[] args) {
+        Box2<String, Integer> b1 = new Box2<>("Name: Bishal | Age: ", 24);
+        b1.getValues();
+    }
 }
 
 class Box2<T, U> {
@@ -12,6 +15,6 @@ class Box2<T, U> {
     }
 
     public void getValues() {
-        System.out.println("Value1: " + value1 + " Values2: " + value2);
+        System.out.println(value1 +""+ value2);
     }
 }
