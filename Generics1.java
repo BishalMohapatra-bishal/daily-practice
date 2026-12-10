@@ -1,5 +1,11 @@
 public class Generics1 {
-    
+    public static void main(String[] args) {
+        Box<Integer> b1 = new Box<>(5, 10);
+        b1.getValues();
+
+        Box<String> b2 = new Box<>("Bishal", "Barasa");
+        b2.getValues();
+    }
 }
 
 class Box<T> {
