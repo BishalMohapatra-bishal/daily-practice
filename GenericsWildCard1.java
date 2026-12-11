@@ -11,7 +11,7 @@ class MyClass1{
 
     public static void show(List<?> values) {
         for(Object b : values) {
-            System.out.print(b);
+            System.out.println(b);
         }
     }
 }
