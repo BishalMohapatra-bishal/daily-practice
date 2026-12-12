@@ -1,6 +1,12 @@
 public class GenericWildCard2 {
     public static void main(String[] args) {
         System.out.println(Box.of("Bishal").get().isEmpty());
+
+        Box<Integer> bi = Box.of(11);
+        System.out.println(bi.isEmpty());
+
+        Box<String> b1 = new Box<>();
+        System.out.println(b1.isEmpty());
     }
 }
 
