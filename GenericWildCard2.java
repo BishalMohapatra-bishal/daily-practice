@@ -1,7 +1,6 @@
 public class GenericWildCard2 {
     public static void main(String[] args) {
         System.out.println(Box.of("Bishal").get());
-        System.out.println();
 
     }
 }
@@ -26,10 +25,7 @@ class Box<T> {
     }
 
     public boolean isEmpty() {
-        if (this.value == null) {
-            return true;
-        }
-        return false;
+        return this.value == null;
     }
 
     public static <U> Box<U> of(U value) {
