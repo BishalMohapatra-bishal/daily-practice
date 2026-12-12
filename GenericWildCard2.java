@@ -4,7 +4,35 @@ public class GenericWildCard2 {
     }
 }
 
-class Box {
+class Box<T> {
+    private T value;
 
-    
+    public Box(T value) {
+        this.value = value;
+    }
+
+    public Box() {
+        this.value = null;
+    }
+
+    public void set(T value) {
+        this.value = value;
+    }
+
+    public T get() {
+        return this.value;
+    }
+
+    public boolean isEmpty() {
+        if (this.value == null) {
+            return true;
+        }
+        return false;
+    }
+
+    public static <U> Box<U> of(U value) {
+        return new Box<>(value);
+    }
+
+
 }
