@@ -1,6 +1,6 @@
 public class SumOfOneToN {
     public static void main(String[] args) {
-        sumToN(10);
+        sumToN(0);
     }
 
     public static void sumToN(int n) {
