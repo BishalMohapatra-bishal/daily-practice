@@ -10,7 +10,6 @@ public class StringFormatp4 {
 
 // Mechanical Keyboard: Rs. 4500.50 (15% OFF)
 
-
 // Question 3: E-Commerce Price Tag
 
 // Task: Given item = "Mechanical Keyboard", originalPrice = 4500.5, and discountPercent = 15, 
