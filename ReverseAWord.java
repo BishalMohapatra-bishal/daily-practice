@@ -5,12 +5,12 @@ public class ReverseAWord {
     public static String reverse(String word) {
         if(word == null) return null;
 
-        String reverseWord = null;
+        String reverseWord = "";
 
         for(int i = word.length() - 1; i >= 0; i--) {
-            byte[] byteWord = word.getBytes();
-            reverseWord += byteWord[i];
+           reverseWord += word.charAt(i);
         }
         return reverseWord;
     }
 }
+
