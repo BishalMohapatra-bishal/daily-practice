@@ -18,7 +18,6 @@ public class Comp {
         list.add(100);
         
         Collections.sort(list, (a, b) -> b - a); 
-
         System.out.println(list);
     }
 }
