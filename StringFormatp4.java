@@ -3,7 +3,6 @@ public class StringFormatp4 {
         String productName = "Mechanical Keyboard";
         double price = 4500.5;
         int off = 15;
-
         System.out.println(String.format("%s: Rs. %.2f (%d%% OFF)", productName, price, off));
     }
 }
