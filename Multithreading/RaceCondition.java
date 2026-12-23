@@ -19,10 +19,17 @@ public static void main(String[] args) {
     t1.start();
     t2.start();
 
+    // try {
+    //     Thread.sleep(2000);
+    // } catch (Exception e) {
+    //    e.printStackTrace();
+    // }
+    
     try {
-        Thread.sleep(2000);
-    } catch (Exception e) {
-       e.printStackTrace();
+        t1.join();
+        t2.join();
+    } catch(InterruptedException i) {
+
     }
     
 
@@ -34,7 +41,7 @@ public static void main(String[] args) {
 class Counters {
     int count;
 
-    public void increment() {
+    public synchronized void increment() {
          count++;
     } 
 }
