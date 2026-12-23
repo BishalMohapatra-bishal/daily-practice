@@ -41,7 +41,10 @@ public static void main(String[] args) {
 class Counters {
     int count;
 
-    public synchronized void increment() {
-         count++;
+    public void increment() {
+        synchronized(this){
+            count++;
+        }
+         
     } 
 }
